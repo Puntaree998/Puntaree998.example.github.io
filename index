@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตัวอย่างใบงาน: Digital Marketing - Happy Pot</title>
+    <style>
+        body {
+            font-family: 'Sarabun', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9fbf9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c5e3b;
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 1.8rem;
+        }
+        header p {
+            margin: 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: white;
+            padding: 2rem 3rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: #2c5e3b;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+            margin-top: 2rem;
+        }
+        h3 {
+            color: #3b7a4d;
+            margin-top: 1.5rem;
+        }
+        .notice {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f1f5f9;
+            color: #1e293b;
+            width: 30%;
+        }
+        ul, ol {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        .checklist {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .checklist li::before {
+            content: "☑ ";
+            color: #2c5e3b;
+            font-weight: bold;
+        }
+        .footer-note {
+            margin-top: 3rem;
+            font-size: 0.85rem;
+            color: #64748b;
+            text-align: center;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>การตลาดดิจิทัลต่อสินค้าเกษตรและสินค้าเพื่อสุขภาพ</h1>
+        <p>สำหรับนักศึกษาชั้นปีที่ 3 หลักสูตรวิทยาศาสตรบัณฑิต<br>สาขาวิชาเกษตรยั่งยืนเพื่อสุขภาพและการประกอบการ</p>
+    </header>
+
+    <div class="container">
+        <h2>กรณีศึกษา: Happy Pot — กระถางย่อยสลายได้รักษ์โลกจากโคนหน่อไม้ฝรั่ง</h2>
+        
+        <div class="notice">
+            <p><strong>หมายเหตุ:</strong> เอกสารนี้เป็นตัวอย่างเชิงการเรียนรู้ตามใบงานล่วงหน้า ข้อมูลคู่แข่งอ้างอิงจากสินค้าที่พบในตลาดออนไลน์จริง ส่วนราคาของ Happy Pot เป็นข้อเสนอเพื่อใช้ฝึกวิเคราะห์การตลาด ไม่ใช่ราคาจำหน่ายจริงที่ยืนยันแล้ว</p>
+            <p><strong>ข้อควรระวังด้านการสื่อสาร:</strong> คำกล่าวอ้าง เช่น “ย่อยสลายได้ 100%” หรือ “ปลูกลงดินได้” ควรใช้เมื่อมีผลทดสอบ/เงื่อนไขการใช้งานรองรับ</p>
+        </div>
+
+        <h3>สิ่งที่เตรียมมาก่อนวันเรียน</h3>
+        <ul class="checklist">
+            <li>เลือกสินค้าเกษตร/สินค้าเพื่อสุขภาพ 1 รายการ</li>
+            <li>เตรียมข้อมูลสินค้า: วัตถุดิบ จุดเด่น ราคา และช่องทางขาย</li>
+            <li>สำรวจคู่แข่ง/ตัวอย่างตลาดออนไลน์อย่างน้อย 3 แบรนด์/ร้าน</li>
+            <li>วิเคราะห์ลูกค้าเป้าหมายเบื้องต้น</li>
+            <li>เตรียมภาพสินค้า/ภาพตัวอย่างเพื่อใช้ต่อยอดเป็นคอนเทนต์</li>
+            <li>สรุปจุดขายเบื้องต้นและคำถามที่อยากขอคำแนะนำในวันเรียน</li>
+        </ul>
+
+        <h2>ใบงานที่ 1: ข้อมูลสินค้าและจุดขายเบื้องต้น</h2>
+        <p><strong>หลักการที่ใช้:</strong> Value Proposition, Product Differentiation, 4Ps และ Story-based Marketing</p>
+        <table>
+            <tr>
+                <th>1. ชื่อสินค้า</th>
+                <td>Happy Pot — กระถางย่อยสลายได้รักษ์โลกจากโคนหน่อไม้ฝรั่ง</td>
+            </tr>
+            <tr>
+                <th>2. ประเภทสินค้า</th>
+                <td>ผลิตภัณฑ์รักษ์โลก / วัสดุปลูก / กระถางเพาะชำปลูกลงดินได้ / ของขวัญสาย Eco & Zero Waste</td>
+            </tr>
+            <tr>
+                <th>3. วัตถุดิบหลัก</th>
+                <td>โคนหน่อไม้ฝรั่งที่เหลือจากการตัดแต่งและคัดทิ้ง นำมาลดความชื้น บดสับเป็นเส้นใย และขึ้นรูปเป็นกระถางด้วยตัวประสานจากธรรมชาติ</td>
+            </tr>
+            <tr>
+                <th>4. จุดเด่นของสินค้า 3 ข้อ</th>
+                <td>
+                    <ol>
+                        <li><strong>จากเศษเหลือสู่ผลิตภัณฑ์มีมูลค่า:</strong> สอดคล้องกับแนวคิด Circular Economy และ BCG</li>
+                        <li><strong>ใช้งานง่ายและลดพลาสติก:</strong> เน้นปลูกลงดินได้ ลดขั้นตอนย้ายกระถางและลดขยะ</li>
+                        <li><strong>เหมาะกับเป็นของขวัญรักษ์โลก:</strong> ดีไซน์ธรรมชาติ สามารถต่อยอดเป็นชุดปลูกสำหรับองค์กร (CSR) ได้</li>
+                    </ol>
+                </td>
+            </tr>
+        </table>
+
+        <h2>ใบงานที่ 2: สำรวจคู่แข่งหรือตัวอย่างตลาดออนไลน์</h2>
+        <p><strong>หลักการที่ใช้:</strong> Competitor Benchmarking, Positioning, Price Anchor</p>
+        <table>
+            <tr>
+                <th>คู่แข่ง/ตัวอย่างตลาด</th>
+                <th>ราคาอ้างอิง</th>
+                <th>Positioning / จุดขายหลัก</th>
+                <th>โอกาสของ Happy Pot</th>
+            </tr>
+            <tr>
+                <td>Panya Seeds — Coconut Coir Pot</td>
+                <td>6 บาท/ใบ (Small)</td>
+                <td>กระถางใยมะพร้าว ย่อยสลายได้ ปลูกลงดินได้</td>
+                <td>เพิ่มความต่างด้วยวัสดุจากโคนหน่อไม้ฝรั่ง เรื่องราวชุมชน และชุดของขวัญ</td>
+            </tr>
+            <tr>
+                <td>Shopee — กระถางใยมะพร้าวทั่วไป</td>
+                <td>1 - 49 บาท (เน้นราคาถูก)</td>
+                <td>ราคาถูก เลือกขนาดได้หลากหลาย</td>
+                <td>หลีกเลี่ยงการแข่งราคา แต่เน้นขายเป็น Bundle หรือชุดรักษ์โลกพร้อมเรื่องเล่า</td>
+            </tr>
+            <tr>
+                <td>FertilPot (ตลาดต่างประเทศ)</td>
+                <td>~2.20 ยูโร</td>
+                <td>ทำจากเส้นใยไม้ ลด transplant stress ใช้ในฟาร์มออร์แกนิก</td>
+                <td>จัดทำข้อมูลทดสอบเชิงวิชาการ เช่น ความแข็งแรง เวลาย่อยสลาย เพื่อเพิ่มความน่าเชื่อถือ</td>
+            </tr>
+        </table>
+
+        <h2>ใบงานที่ 3: วิเคราะห์ลูกค้าเป้าหมายเบื้องต้น (Persona)</h2>
+        <table>
+            <tr>
+                <th>ชื่อ Persona</th>
+                <td><strong>มินท์ — Plant Parent มือใหม่สาย Eco</strong></td>
+            </tr>
+            <tr>
+                <th>ข้อมูลพื้นฐานและไลฟ์สไตล์</th>
+                <td>อายุ 29 ปี พนักงานออฟฟิศ/ครีเอทีฟ อยู่คอนโด ชอบแต่งห้องด้วยต้นไม้เล็กๆ สนใจ Zero Waste</td>
+            </tr>
+            <tr>
+                <th>ปัญหาหลัก (Pain Point)</th>
+                <td>อยากปลูกต้นไม้แต่ไม่อยากใช้กระถางพลาสติกเพิ่ม กลัวการย้ายปลูกทำให้ต้นไม้ช้ำหรือดินเลอะเทอะ</td>
+            </tr>
+            <tr>
+                <th>ข้อความที่โดนใจ (Hook)</th>
+                <td>“เริ่มปลูกต้นไม้ได้ง่าย ไม่เพิ่มขยะพลาสติก — Happy Pot กระถางรักษ์โลกจากโคนหน่อไม้ฝรั่ง”</td>
+            </tr>
+        </table>
+
+        <h2>ใบงานที่ 4: สรุป Product & Market Brief</h2>
+        <table>
+            <tr>
+                <th>จุดขายหลัก 1 ประโยค</th>
+                <td>Happy Pot เปลี่ยนโคนหน่อไม้ฝรั่งที่เคยถูกทิ้งให้เป็นกระถางรักษ์โลกที่ปลูกต้นไม้ได้ง่าย สวย และมีเรื่องเล่าจากชุมชน</td>
+            </tr>
+            <tr>
+                <th>ไอเดียคอนเทนต์เบื้องต้น</th>
+                <td>
+                    <ul>
+                        <li><strong>Hook:</strong> “กระถางนี้ทำจากเศษโคนหน่อไม้ฝรั่งจริงไหม?”</li>
+                        <li><strong>Demo:</strong> ปลูกทั้งกระถางลงดิน</li>
+                        <li><strong>Before–After:</strong> จากเศษเกษตรสู่ Happy Pot</li>
+                        <li><strong>FAQ:</strong> กลัวรา/รดน้ำยังไง/อยู่ได้นานแค่ไหน</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+        <div class="footer-note">
+            เอกสารฉบับนี้ใช้สำหรับการจัดการเรียนการสอนเท่านั้น | ปรับปรุงข้อมูลล่าสุด: 7 มิถุนายน 2569
+        </div>
+    </div>
+
+</body>
+</html>
